@@ -45,7 +45,10 @@
     "./jubilee-booth-review": "./controls/jubilee-booth-review.js",
     "./jubilee-reel-history": "./controls/jubilee-reel-history.js",
     "./jubilee-curtain-dialog": "./controls/jubilee-curtain-dialog.js",
-    "./jubilee-telescope-zoom": "./controls/jubilee-telescope-zoom.js"
+    "./jubilee-telescope-zoom": "./controls/jubilee-telescope-zoom.js",
+    "./jubilee-card-sort": "./controls/jubilee-card-sort.js",
+    "./jubilee-thermometer-convert": "./controls/jubilee-thermometer-convert.js",
+    "./jubilee-capsule-export": "./controls/jubilee-capsule-export.js"
   },
   "files": [
     "controls",
