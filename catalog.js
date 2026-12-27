@@ -66,5 +66,38 @@ export const ITEMS=[
       "pencil-write.webp"
     ],
     "tag": "jubilee-pencil-field"
+  },
+  {
+    "slug": "jubilee-page-tabs",
+    "title": "Page Tabs",
+    "category": "Navigation",
+    "description": "Original illustrated page cards rise and sleep as true selected tabs with actual panel content.",
+    "art": [
+      "page-rest.webp",
+      "page-awake.webp"
+    ],
+    "tag": "jubilee-page-tabs"
+  },
+  {
+    "slug": "jubilee-bellows-progress",
+    "title": "Bellows Progress",
+    "category": "Progress",
+    "description": "An illustrated bellows strains as real supplied progress fills the gauge; completion relaxes.",
+    "art": [
+      "bellows-rest.webp",
+      "bellows-puff.webp"
+    ],
+    "tag": "jubilee-bellows-progress"
+  },
+  {
+    "slug": "jubilee-rosette-rating",
+    "title": "Rosette Rating",
+    "category": "Selection",
+    "description": "Five original carnival rosettes wake in a sequence when genuine rating increases and nod off when decreased.",
+    "art": [
+      "rosette-rest.webp",
+      "rosette-awake.webp"
+    ],
+    "tag": "jubilee-rosette-rating"
   }
 ];
