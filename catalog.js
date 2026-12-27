@@ -231,5 +231,39 @@ export const ITEMS=[
       "trolley-active.webp"
     ],
     "tag": "jubilee-trolley-order"
+  },
+  {
+    "slug": "jubilee-calendar-flip",
+    "title": "Calendar Flip",
+    "category": "Fields",
+    "description": "A real date picker with a painted calendar whose page turns forward or backward, including leap days.",
+    "art": [
+      "calendar-rest.webp",
+      "calendar-active.webp"
+    ],
+    "tag": "jubilee-calendar-flip"
+  },
+  {
+    "slug": "jubilee-label-dispenser",
+    "title": "Label Dispenser",
+    "category": "Fields",
+    "description": "Enamel label machine prints unique local tags, removes them and rejects duplicates.",
+    "art": [
+      "label-rest.webp",
+      "label-active.webp"
+    ],
+    "tag": "jubilee-label-dispenser"
+  },
+  {
+    "slug": "jubilee-binocular-compare",
+    "title": "Binocular Compare",
+    "category": "Selection",
+    "description": "A painted binocular character controls actual color/monochrome comparison across the same original seaside illustration.",
+    "art": [
+      "binocular-rest.webp",
+      "binocular-active.webp",
+      "binocular-scene.webp"
+    ],
+    "tag": "jubilee-binocular-compare"
   }
 ];
