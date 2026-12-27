@@ -36,7 +36,10 @@
     "./jubilee-binocular-compare": "./controls/jubilee-binocular-compare.js",
     "./jubilee-horn-volume": "./controls/jubilee-horn-volume.js",
     "./jubilee-typewriter-note": "./controls/jubilee-typewriter-note.js",
-    "./jubilee-balance-allocation": "./controls/jubilee-balance-allocation.js"
+    "./jubilee-balance-allocation": "./controls/jubilee-balance-allocation.js",
+    "./jubilee-skate-position": "./controls/jubilee-skate-position.js",
+    "./jubilee-storybook-mark": "./controls/jubilee-storybook-mark.js",
+    "./jubilee-sift-filter": "./controls/jubilee-sift-filter.js"
   },
   "files": [
     "controls",
