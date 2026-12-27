@@ -1,7 +1,7 @@
 # Jubilee Toon Controls
 An original cast of illustrated, living controls: real native input state, elastic hand-inked animation, self-contained images and zero runtime dependencies.
 
-**Target:** 45 independent controls. Source implements 9; browser and release status verified separately.
+**Target:** 45 independent controls. Source implements 12; browser and release status verified separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/jubilee-toon-controls/)
 - [Installation](docs/INSTALL.md)
@@ -22,6 +22,9 @@ An original cast of illustrated, living controls: real native input state, elast
 | Page Tabs | `@brajesh31-dev/jubilee-page-tabs` |
 | Bellows Progress | `@brajesh31-dev/jubilee-bellows-progress` |
 | Rosette Rating | `@brajesh31-dev/jubilee-rosette-rating` |
+| Envelope Notice | `@brajesh31-dev/jubilee-envelope-notice` |
+| Kite Help | `@brajesh31-dev/jubilee-kite-help` |
+| Tally Stepper | `@brajesh31-dev/jubilee-tally-stepper` |
 
 ## Build and verification
 
