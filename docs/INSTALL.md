@@ -36,4 +36,7 @@ Download individual standalone JS source from each full demo. Import it with a m
 | Signal Priority | `npm i @brajesh31-dev/jubilee-signal-priority` |
 | Pocket Stopwatch | `npm i @brajesh31-dev/jubilee-pocket-stopwatch` |
 | Booth Review | `npm i @brajesh31-dev/jubilee-booth-review` |
+| Reel History | `npm i @brajesh31-dev/jubilee-reel-history` |
+| Curtain Dialog | `npm i @brajesh31-dev/jubilee-curtain-dialog` |
+| Telescope Zoom | `npm i @brajesh31-dev/jubilee-telescope-zoom` |
 | Full kit | `npm i @brajesh31-dev/jubilee-toon-controls` |
