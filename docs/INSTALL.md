@@ -6,4 +6,7 @@ Download individual standalone JS source from each full demo. Import it with a m
 | Bellhop Bell | `npm i @brajesh31-dev/jubilee-bellhop` |
 | Lantern Switch | `npm i @brajesh31-dev/jubilee-lantern-switch` |
 | Air-Pump Range | `npm i @brajesh31-dev/jubilee-pump-range` |
+| Stamp Check | `npm i @brajesh31-dev/jubilee-stamp-check` |
+| Ticket Radio | `npm i @brajesh31-dev/jubilee-ticket-radio` |
+| Pencil Field | `npm i @brajesh31-dev/jubilee-pencil-field` |
 | Full kit | `npm i @brajesh31-dev/jubilee-toon-controls` |
