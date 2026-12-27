@@ -398,5 +398,38 @@ export const ITEMS=[
       "telescope-view.webp"
     ],
     "tag": "jubilee-telescope-zoom"
+  },
+  {
+    "slug": "jubilee-card-sort",
+    "title": "Card Sort",
+    "category": "Selection",
+    "description": "A painted mechanical sorter reorders real local records stably by name or duration, ascending and descending.",
+    "art": [
+      "sorter-rest.webp",
+      "sorter-active.webp"
+    ],
+    "tag": "jubilee-card-sort"
+  },
+  {
+    "slug": "jubilee-thermometer-convert",
+    "title": "Thermometer Convert",
+    "category": "Fields",
+    "description": "An illustrated thermometer measures a real canonical temperature, converting Celsius/Fahrenheit without rounding drift.",
+    "art": [
+      "thermometer-rest.webp",
+      "thermometer-active.webp"
+    ],
+    "tag": "jubilee-thermometer-convert"
+  },
+  {
+    "slug": "jubilee-capsule-export",
+    "title": "Capsule Export",
+    "category": "Actions",
+    "description": "A pneumatic mail carrier delivers a real local JSON Blob download of supplied serializable data.",
+    "art": [
+      "capsule-rest.webp",
+      "capsule-active.webp"
+    ],
+    "tag": "jubilee-capsule-export"
   }
 ];
