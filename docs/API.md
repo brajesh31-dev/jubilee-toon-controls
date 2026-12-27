@@ -55,3 +55,7 @@ All elements are standalone form-associated custom elements exposing actual valu
 - `jubilee-engine-retry`: task callback accepts AbortSignal; value {state,attempt}.
 - `jubilee-ruler-split`: value split integer 20–80; cancel restores drag starting point.
 - `jubilee-dayclock-schedule`: value {start,end,duration,overnight}, duration in minutes.
+
+- `jubilee-toolchest-check`: value selected tools array; true native indeterminate parent.
+- `jubilee-telegraph-shortcut`: value recorded chord string or null; no global key listener or interception of reserved commands.
+- `jubilee-clapper-slate`: draft validated values and exact calculated timecode; value committed snapshot or null.
