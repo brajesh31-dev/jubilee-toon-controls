@@ -1,7 +1,7 @@
 # Jubilee Toon Controls
 An original cast of illustrated, living controls: real native input state, elastic hand-inked animation, self-contained images and zero runtime dependencies.
 
-**Target:** 45 independent controls. Source implements 27; browser and release status verified separately.
+**Target:** 45 independent controls. Source implements 30; browser and release status verified separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/jubilee-toon-controls/)
 - [Installation](docs/INSTALL.md)
@@ -40,6 +40,9 @@ An original cast of illustrated, living controls: real native input state, elast
 | Horn Volume | `@brajesh31-dev/jubilee-horn-volume` |
 | Typewriter Note | `@brajesh31-dev/jubilee-typewriter-note` |
 | Balance Allocation | `@brajesh31-dev/jubilee-balance-allocation` |
+| Skate Position | `@brajesh31-dev/jubilee-skate-position` |
+| Storybook Mark | `@brajesh31-dev/jubilee-storybook-mark` |
+| Sift Filter | `@brajesh31-dev/jubilee-sift-filter` |
 
 ## Build and verification
 
