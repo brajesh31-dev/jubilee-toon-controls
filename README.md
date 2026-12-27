@@ -1,7 +1,7 @@
 # Jubilee Toon Controls
 An original cast of illustrated, living controls: real native input state, elastic hand-inked animation, self-contained images and zero runtime dependencies.
 
-**Target:** 45 independent controls. Source implements 3; browser and release status verified separately.
+**Target:** 45 independent controls. Source implements 6; browser and release status verified separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/jubilee-toon-controls/)
 - [Installation](docs/INSTALL.md)
@@ -16,6 +16,9 @@ An original cast of illustrated, living controls: real native input state, elast
 | Bellhop Bell | `@brajesh31-dev/jubilee-bellhop` |
 | Lantern Switch | `@brajesh31-dev/jubilee-lantern-switch` |
 | Air-Pump Range | `@brajesh31-dev/jubilee-pump-range` |
+| Stamp Check | `@brajesh31-dev/jubilee-stamp-check` |
+| Ticket Radio | `@brajesh31-dev/jubilee-ticket-radio` |
+| Pencil Field | `@brajesh31-dev/jubilee-pencil-field` |
 
 ## Build and verification
 
