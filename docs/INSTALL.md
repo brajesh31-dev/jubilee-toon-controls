@@ -45,4 +45,7 @@ Download individual standalone JS source from each full demo. Import it with a m
 | Engine Retry | `npm i @brajesh31-dev/jubilee-engine-retry` |
 | Ruler Split | `npm i @brajesh31-dev/jubilee-ruler-split` |
 | Dayclock Schedule | `npm i @brajesh31-dev/jubilee-dayclock-schedule` |
+| Toolchest Check | `npm i @brajesh31-dev/jubilee-toolchest-check` |
+| Telegraph Shortcut | `npm i @brajesh31-dev/jubilee-telegraph-shortcut` |
+| Clapper Slate | `npm i @brajesh31-dev/jubilee-clapper-slate` |
 | Full kit | `npm i @brajesh31-dev/jubilee-toon-controls` |
