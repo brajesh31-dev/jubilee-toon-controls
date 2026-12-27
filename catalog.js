@@ -198,5 +198,38 @@ export const ITEMS=[
       "tape-active.webp"
     ],
     "tag": "jubilee-tape-band"
+  },
+  {
+    "slug": "jubilee-pigment-picker",
+    "title": "Pigment Picker",
+    "category": "Selection",
+    "description": "A painted palette chooses a genuine named color and transfers its exact value to a paint daub.",
+    "art": [
+      "palette-rest.webp",
+      "palette-active.webp"
+    ],
+    "tag": "jubilee-pigment-picker"
+  },
+  {
+    "slug": "jubilee-lock-visibility",
+    "title": "Lock Visibility",
+    "category": "Fields",
+    "description": "An original brass padlock opens and closes to reveal or hide actual locally typed practice text.",
+    "art": [
+      "lock-rest.webp",
+      "lock-active.webp"
+    ],
+    "tag": "jubilee-lock-visibility"
+  },
+  {
+    "slug": "jubilee-trolley-order",
+    "title": "Trolley Order",
+    "category": "Navigation",
+    "description": "An enamel railway trolley takes a selected real queue item to its next or prior position.",
+    "art": [
+      "trolley-rest.webp",
+      "trolley-active.webp"
+    ],
+    "tag": "jubilee-trolley-order"
   }
 ];
