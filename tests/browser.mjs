@@ -1,0 +1,26 @@
+import assert from 'node:assert/strict';
+import {chromium} from 'playwright';
+import {createServer} from 'node:http';
+import {readFile} from 'node:fs/promises';
+import {resolve,extname,sep} from 'node:path';
+import {ITEMS,TARGET} from '../catalog.js';
+const root=resolve('.'),types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.webp':'image/webp','.md':'text/plain'};
+const server=createServer(async(req,res)=>{try{let p=resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://127.0.0.1').pathname));if(p===root)p=resolve(root,'index.html');if(!p.startsWith(root+sep))throw Error('path');let b=await readFile(p);res.writeHead(200,{'content-type':types[extname(p)]||'application/octet-stream'});res.end(b)}catch{res.writeHead(404);res.end()}});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));const url='http://127.0.0.1:'+server.address().port;let browser;
+const cases={
+'jubilee-bellhop':async(c,p)=>{let b=c.getByRole('button',{name:'Ring bell'});await b.press('Space');await b.click();assert.equal(await c.evaluate(e=>e.value),2);assert.equal(await p.locator('form').evaluate(f=>new FormData(f).get('value')),'2');await c.getByRole('button',{name:'Undo'}).click();assert.equal(await c.evaluate(e=>e.value),1);await p.getByRole('button',{name:'Reset control'}).click();assert.equal(await c.evaluate(e=>e.value),0)},
+'jubilee-lantern-switch':async(c,p)=>{let b=c.getByRole('switch',{name:'Lantern lights'});await b.press('Space');assert.equal(await c.evaluate(e=>e.value),true);await p.waitForFunction(()=>document.querySelector('jubilee-lantern-switch').visualPosition>.999);assert.equal(await p.locator('form').evaluate(f=>new FormData(f).get('value')),'true');await b.click();await b.click();await b.click();await p.waitForFunction(()=>document.querySelector('jubilee-lantern-switch').visualPosition<.001);assert.equal(await c.evaluate(e=>e.value),false)},
+'jubilee-pump-range':async(c,p)=>{let a=c.getByRole('slider',{name:'Pump pressure'});await a.press('End');assert.equal(await c.evaluate(e=>e.value),100);await a.press('Home');assert.equal(await c.evaluate(e=>e.value),0);await c.evaluate(e=>e.value=37);assert.equal(await p.locator('form').evaluate(f=>new FormData(f).get('value')),'37');assert.equal(await c.locator('.hand').evaluate(e=>e.style.left),'37%');let h=await c.locator('.hand').boundingBox(),r=await c.locator('.rail').boundingBox();await p.mouse.move(h.x+h.width/2,r.y+r.height/2);await p.mouse.down();await p.mouse.move(r.x+r.width*.85,r.y+r.height/2,{steps:5});await p.mouse.up();assert.ok(await c.evaluate(e=>e.value)>=80);h=await c.locator('.hand').boundingBox();await p.mouse.move(h.x+h.width/2,r.y+r.height/2);await p.mouse.down();await p.mouse.move(r.x+r.width*.15,r.y+r.height/2,{steps:5});await p.mouse.up();assert.ok(await c.evaluate(e=>e.value)<=20);await a.press('Home');assert.equal(await c.evaluate(e=>e.value),0)}
+};
+try{
+ browser=await chromium.launch({headless:true});
+ const widths=process.env.JUBILEE_WIDTH?[+process.env.JUBILEE_WIDTH]:[930,390,320],motions=process.env.JUBILEE_MOTION?[process.env.JUBILEE_MOTION]:['no-preference','reduce'];
+ for(const width of widths)for(const motion of motions){
+ let context=await browser.newContext({viewport:{width,height:850},reducedMotion:motion});let page=await context.newPage();let errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto(url);await page.waitForFunction(()=>document.querySelector('#grid').getAttribute('aria-busy')==='false');assert.equal(await page.locator('#count').textContent(),ITEMS.length+' / '+TARGET);assert.ok(await page.locator('#grid article').count());
+ await page.getByRole('searchbox',{name:'SEARCH CONTROLS'}).fill('Bellhop Bell');await page.waitForFunction(()=>document.querySelector('#status').textContent==='1 matching controls');assert.equal(await page.locator('#grid article').count(),1);await page.getByRole('searchbox',{name:'SEARCH CONTROLS'}).fill('no-such-character');await page.waitForFunction(()=>document.querySelector('#status').textContent==='0 matching controls');assert.equal(await page.locator('#grid article').count(),0);await page.getByRole('searchbox',{name:'SEARCH CONTROLS'}).fill('');await page.waitForFunction(()=>document.querySelector('#status').textContent===document.querySelector('#count').textContent.split(' / ')[0]+' matching controls');
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'gallery overflow');assert.deepEqual(errors,[]);
+ for(const item of ITEMS){assert.ok(cases[item.slug],'missing test '+item.slug);await page.goto(url+'/demo.html?control='+item.slug);const c=page.locator(item.tag);await c.waitFor({state:'visible'});await page.waitForFunction(tag=>{const e=document.querySelector(tag);return e?.shadowRoot&&[...e.shadowRoot.querySelectorAll('img')].every(i=>i.complete&&i.naturalWidth>0)},item.tag);await cases[item.slug](c,page);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'demo overflow '+item.slug);assert.equal(await page.locator('#source').getAttribute('href'),'./controls/'+item.slug+'.js');assert.deepEqual(errors,[],'page error in '+item.slug);}
+ console.log(width+'px / '+motion+': '+ITEMS.length+' standalone routes, state + reversal verified');await context.close();
+ }
+}finally{await browser?.close();server.close()}
