@@ -31,3 +31,7 @@ All elements are standalone form-associated custom elements exposing actual valu
 - `jubilee-calendar-flip`: ISO date setter and getter; bounds 2026–2028.
 - `jubilee-label-dispenser`: value array of up to five unique nonempty labels.
 - `jubilee-binocular-compare`: value integer 0–100; exact layer clipping percentage.
+
+- `jubilee-horn-volume`: value {level,muted,effective}; no autoplay.
+- `jubilee-typewriter-note`: value string, maximum 160, no storage or network.
+- `jubilee-balance-allocation`: value {left,right}, sum exactly 12.
