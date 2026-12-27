@@ -15,4 +15,7 @@ Download individual standalone JS source from each full demo. Import it with a m
 | Envelope Notice | `npm i @brajesh31-dev/jubilee-envelope-notice` |
 | Kite Help | `npm i @brajesh31-dev/jubilee-kite-help` |
 | Tally Stepper | `npm i @brajesh31-dev/jubilee-tally-stepper` |
+| Magnifier Search | `npm i @brajesh31-dev/jubilee-magnifier-search` |
+| Suitcase Intake | `npm i @brajesh31-dev/jubilee-suitcase-intake` |
+| Alarm Countdown | `npm i @brajesh31-dev/jubilee-alarm-countdown` |
 | Full kit | `npm i @brajesh31-dev/jubilee-toon-controls` |
