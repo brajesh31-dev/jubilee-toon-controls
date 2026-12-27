@@ -31,7 +31,8 @@ export const ITEMS=[
       "pump-rest.webp",
       "pump-puff.webp"
     ],
-    "tag": "jubilee-pump-range"
+    "tag": "jubilee-pump-range",
+    "version": 2
   },
   {
     "slug": "jubilee-stamp-check",
