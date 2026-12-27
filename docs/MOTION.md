@@ -36,3 +36,12 @@ The original kite moves and reveals its actual hint bubble; real native focus/ta
 
 ## Tally Stepper
 The actual digit rolls in the direction of the step while the character reacts and settles.
+
+## Magnifier Search
+The lens rotates with real search changes; actual selected result is preserved only while matching.
+
+## Suitcase Intake
+Original suitcase opens only with accepted files, rebounds on actual add/remove, and closes when empty.
+
+## Alarm Countdown
+Clock expression changes on real running/completion, numeric dial reports exact remaining time, completion shakes only after actual time elapses.
