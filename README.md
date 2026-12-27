@@ -1,13 +1,15 @@
 # Jubilee Toon Controls
 An original cast of illustrated, living controls: real native input state, elastic hand-inked animation, self-contained images and zero runtime dependencies.
 
-**Target:** 45 independent controls. Source implements 45; browser and release status verified separately.
+**45 independent controls**, with 92 individually authored painted WebP assets embedded in one-file modules. Every control has real state and a standalone demo. Release status and downloadable packages are available in [GitHub Releases](https://github.com/brajesh31-dev/jubilee-toon-controls/releases).
 
 - [Live gallery](https://brajesh31-dev.github.io/jubilee-toon-controls/)
 - [Installation](docs/INSTALL.md)
 - [Interaction and accessibility](docs/ACCESSIBILITY.md)
 - [Motion system](docs/MOTION.md)
 - [API](docs/API.md)
+- [Release checklist](docs/RELEASE.md)
+- [Changelog](CHANGELOG.md)
 
 ## Components
 
