@@ -1,0 +1,1 @@
+Jubilee Toon Controls: standalone original illustrated controls under MIT. Every source file is independently usable without a runtime library. See catalog.js, docs/API.md, docs/MOTION.md, docs/INSTALL.md.
