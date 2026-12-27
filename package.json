@@ -12,7 +12,10 @@
   "exports": {
     "./jubilee-bellhop": "./controls/jubilee-bellhop.js",
     "./jubilee-lantern-switch": "./controls/jubilee-lantern-switch.js",
-    "./jubilee-pump-range": "./controls/jubilee-pump-range.js"
+    "./jubilee-pump-range": "./controls/jubilee-pump-range.js",
+    "./jubilee-stamp-check": "./controls/jubilee-stamp-check.js",
+    "./jubilee-ticket-radio": "./controls/jubilee-ticket-radio.js",
+    "./jubilee-pencil-field": "./controls/jubilee-pencil-field.js"
   },
   "files": [
     "controls",
