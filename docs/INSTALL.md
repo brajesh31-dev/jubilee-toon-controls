@@ -42,4 +42,7 @@ Download individual standalone JS source from each full demo. Import it with a m
 | Card Sort | `npm i @brajesh31-dev/jubilee-card-sort` |
 | Thermometer Convert | `npm i @brajesh31-dev/jubilee-thermometer-convert` |
 | Capsule Export | `npm i @brajesh31-dev/jubilee-capsule-export` |
+| Engine Retry | `npm i @brajesh31-dev/jubilee-engine-retry` |
+| Ruler Split | `npm i @brajesh31-dev/jubilee-ruler-split` |
+| Dayclock Schedule | `npm i @brajesh31-dev/jubilee-dayclock-schedule` |
 | Full kit | `npm i @brajesh31-dev/jubilee-toon-controls` |
