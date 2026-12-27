@@ -72,3 +72,12 @@ Printed label leaves the slot and enters the collection; removal reverses strip 
 
 ## Binocular Compare
 The lens character focuses while the real dividing grip and clipping change continuously in either direction.
+
+## Horn Volume
+Horn sound test triggers measured gain and reaction; independent wave rings extend and collapse with effective gain.
+
+## Typewriter Note
+The paper moves according to actual caret column and row while the painted machine recoils on edits; Clear reverses feed.
+
+## Balance Allocation
+Real weight distribution rotates the beam and oppositely moves each pan with damped settle, explicit reversible transfer.
