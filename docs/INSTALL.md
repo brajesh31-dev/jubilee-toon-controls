@@ -27,4 +27,7 @@ Download individual standalone JS source from each full demo. Import it with a m
 | Calendar Flip | `npm i @brajesh31-dev/jubilee-calendar-flip` |
 | Label Dispenser | `npm i @brajesh31-dev/jubilee-label-dispenser` |
 | Binocular Compare | `npm i @brajesh31-dev/jubilee-binocular-compare` |
+| Horn Volume | `npm i @brajesh31-dev/jubilee-horn-volume` |
+| Typewriter Note | `npm i @brajesh31-dev/jubilee-typewriter-note` |
+| Balance Allocation | `npm i @brajesh31-dev/jubilee-balance-allocation` |
 | Full kit | `npm i @brajesh31-dev/jubilee-toon-controls` |
