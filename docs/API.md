@@ -7,3 +7,7 @@ All elements are standalone form-associated custom elements exposing actual valu
 - `jubilee-stamp-check`: boolean checked value.
 - `jubilee-ticket-radio`: Matinee, Evening, or Late show.
 - `jubilee-pencil-field`: native text value, maximum 60 code units.
+
+- `jubilee-page-tabs`: Scene, Color, Timing native tab selection plus keyboard navigation.
+- `jubilee-bellows-progress`: value setter/getter bounded integer 0–100, native progress.
+- `jubilee-rosette-rating`: native rating 0–5, clear.
