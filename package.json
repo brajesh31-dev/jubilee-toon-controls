@@ -24,7 +24,10 @@
     "./jubilee-tally-stepper": "./controls/jubilee-tally-stepper.js",
     "./jubilee-magnifier-search": "./controls/jubilee-magnifier-search.js",
     "./jubilee-suitcase-intake": "./controls/jubilee-suitcase-intake.js",
-    "./jubilee-alarm-countdown": "./controls/jubilee-alarm-countdown.js"
+    "./jubilee-alarm-countdown": "./controls/jubilee-alarm-countdown.js",
+    "./jubilee-carbon-copy": "./controls/jubilee-carbon-copy.js",
+    "./jubilee-file-accordion": "./controls/jubilee-file-accordion.js",
+    "./jubilee-tape-band": "./controls/jubilee-tape-band.js"
   },
   "files": [
     "controls",
