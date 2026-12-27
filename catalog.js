@@ -464,5 +464,38 @@ export const ITEMS=[
       "dayclock-active.webp"
     ],
     "tag": "jubilee-dayclock-schedule"
+  },
+  {
+    "slug": "jubilee-toolchest-check",
+    "title": "Toolchest Check",
+    "category": "Selection",
+    "description": "A real native parent checkbox reflects mixed state from three separately selected tools in an illustrated chest.",
+    "art": [
+      "toolchest-rest.webp",
+      "toolchest-active.webp"
+    ],
+    "tag": "jubilee-toolchest-check"
+  },
+  {
+    "slug": "jubilee-telegraph-shortcut",
+    "title": "Telegraph Shortcut",
+    "category": "Fields",
+    "description": "A vintage telegraph key records an intentional focused keyboard chord and supports Escape cancellation and clear.",
+    "art": [
+      "telegraph-rest.webp",
+      "telegraph-active.webp"
+    ],
+    "tag": "jubilee-telegraph-shortcut"
+  },
+  {
+    "slug": "jubilee-clapper-slate",
+    "title": "Clapper Slate",
+    "category": "Actions",
+    "description": "A real validated film scene/take/frame-rate and frame-count form calculates exact non-drop timecode and commits or undoes a snapshot.",
+    "art": [
+      "clapper-rest.webp",
+      "clapper-active.webp"
+    ],
+    "tag": "jubilee-clapper-slate"
   }
 ];
