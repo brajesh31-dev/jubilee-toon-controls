@@ -298,5 +298,38 @@ export const ITEMS=[
       "balance-active.webp"
     ],
     "tag": "jubilee-balance-allocation"
+  },
+  {
+    "slug": "jubilee-skate-position",
+    "title": "Skate Position",
+    "category": "Selection",
+    "description": "A roller-skate character is the movable marker on a real two-axis captured pointer control, with native alternate sliders.",
+    "art": [
+      "skate-rest.webp",
+      "skate-active.webp"
+    ],
+    "tag": "jubilee-skate-position"
+  },
+  {
+    "slug": "jubilee-storybook-mark",
+    "title": "Storybook Mark",
+    "category": "Navigation",
+    "description": "A painted storybook stores one actual local bookmark, resumes the saved page, or clears it.",
+    "art": [
+      "storybook-rest.webp",
+      "storybook-active.webp"
+    ],
+    "tag": "jubilee-storybook-mark"
+  },
+  {
+    "slug": "jubilee-sift-filter",
+    "title": "Sift Filter",
+    "category": "Selection",
+    "description": "An enamel colander sifts a real local list according to genuine native category checkboxes.",
+    "art": [
+      "colander-rest.webp",
+      "colander-active.webp"
+    ],
+    "tag": "jubilee-sift-filter"
   }
 ];
