@@ -63,3 +63,12 @@ Shackle opens as input type switches, reversible squash and tilt; no password st
 
 ## Trolley Order
 Actual queue positions move the trolley in both directions on the rail, velocity anticipation and settle; boundary buttons disabled.
+
+## Calendar Flip
+Page flips with signed rotation and squash follow-through; exact UTC date arithmetic, real native date field.
+
+## Label Dispenser
+Printed label leaves the slot and enters the collection; removal reverses strip direction, actual state changes and focus restore.
+
+## Binocular Compare
+The lens character focuses while the real dividing grip and clipping change continuously in either direction.
