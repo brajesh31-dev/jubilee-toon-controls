@@ -18,3 +18,12 @@ Awake ticket rises and settles with distinct illustrated pose; other characters 
 
 ## Pencil Field
 Measured caret position follows native selection including Home/End and scrolling; character reacts only to genuine input.
+
+## Page Tabs
+Actual selected card rises on its flexible legs, previous one retracts; activation also changes the semantic tabpanel.
+
+## Bellows Progress
+Actual fill follows supplied value, straining face changes only during incomplete progress, at completion the bellows settles with a celebratory burst.
+
+## Rosette Rating
+Distinct illustrated awake/sleeping medallions rebound in actual changed order with reverse sequence and real form value.
