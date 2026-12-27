@@ -126,3 +126,12 @@ Actual divider tracks the pointer, left/right widths change instantly and revers
 
 ## Dayclock Schedule
 Independent dial arc matches exact interval and needle moves to actual end time; actor changes for overnight.
+
+## Toolchest Check
+Chest opens when any selected, each independent drawer handle moves only for its own flag, all retraction reverses state.
+
+## Telegraph Shortcut
+Telegraph lever presses on accepted chord, returns independently; live keycaps reflect the exact captured chord.
+
+## Clapper Slate
+Clapper hinge closes with committed snapshot, opens on edit invalidation/undo, impact recoil; exact frame count, no simulated result.
