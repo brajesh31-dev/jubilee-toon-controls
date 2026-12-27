@@ -43,3 +43,7 @@ All elements are standalone form-associated custom elements exposing actual valu
 - `jubilee-signal-priority`: value urgent, normal or low.
 - `jubilee-pocket-stopwatch`: value {elapsed,running,laps}; millisecond durations.
 - `jubilee-booth-review`: value confirmed selection or null.
+
+- `jubilee-reel-history`: value current snapshot text; up to 20 snapshots.
+- `jubilee-curtain-dialog`: value scene or null; native dialog, Escape cancels.
+- `jubilee-telescope-zoom`: value percent 100–300 in increments of 10.
