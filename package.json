@@ -51,7 +51,10 @@
     "./jubilee-capsule-export": "./controls/jubilee-capsule-export.js",
     "./jubilee-engine-retry": "./controls/jubilee-engine-retry.js",
     "./jubilee-ruler-split": "./controls/jubilee-ruler-split.js",
-    "./jubilee-dayclock-schedule": "./controls/jubilee-dayclock-schedule.js"
+    "./jubilee-dayclock-schedule": "./controls/jubilee-dayclock-schedule.js",
+    "./jubilee-toolchest-check": "./controls/jubilee-toolchest-check.js",
+    "./jubilee-telegraph-shortcut": "./controls/jubilee-telegraph-shortcut.js",
+    "./jubilee-clapper-slate": "./controls/jubilee-clapper-slate.js"
   },
   "files": [
     "controls",
