@@ -19,3 +19,7 @@ All elements are standalone form-associated custom elements exposing actual valu
 - `jubilee-magnifier-search`: query,selected; matches array.
 - `jubilee-suitcase-intake`: selected file metadata array; no upload.
 - `jubilee-alarm-countdown`: duration,remaining milliseconds,running.
+
+- `jubilee-carbon-copy`: text setter, copy promise, value {text,copied}.
+- `jubilee-file-accordion`: value is selected label or null.
+- `jubilee-tape-band`: value {low,high}; 0–100 noncrossing.
