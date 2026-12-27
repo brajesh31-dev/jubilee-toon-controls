@@ -1,0 +1,41 @@
+{
+  "name": "@brajesh31-dev/jubilee-toon-controls",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Original living-cartoon UI controls with illustrated art and elastic motion",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/jubilee-toon-controls.git"
+  },
+  "exports": {
+    "./jubilee-bellhop": "./controls/jubilee-bellhop.js",
+    "./jubilee-lantern-switch": "./controls/jubilee-lantern-switch.js",
+    "./jubilee-pump-range": "./controls/jubilee-pump-range.js"
+  },
+  "files": [
+    "controls",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "docs",
+    "index.html",
+    "demo.html",
+    "gallery.css",
+    "gallery.js",
+    "catalog.js",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "LLM.txt"
+  ],
+  "scripts": {
+    "check": "node tests/check.mjs",
+    "test": "node tests/browser.mjs",
+    "pack:local": "node scripts/pack-local.mjs",
+    "verify:install": "node scripts/verify-install.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  }
+}
