@@ -47,3 +47,7 @@ All elements are standalone form-associated custom elements exposing actual valu
 - `jubilee-reel-history`: value current snapshot text; up to 20 snapshots.
 - `jubilee-curtain-dialog`: value scene or null; native dialog, Escape cancels.
 - `jubilee-telescope-zoom`: value percent 100–300 in increments of 10.
+
+- `jubilee-card-sort`: value {key,ascending,records}; stable equal-key order.
+- `jubilee-thermometer-convert`: value {celsius,fahrenheit,unit}; -40–100°C.
+- `jubilee-capsule-export`: data setter; download() requests download; value metadata or null.
