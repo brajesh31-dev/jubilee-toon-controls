@@ -30,7 +30,10 @@
     "./jubilee-tape-band": "./controls/jubilee-tape-band.js",
     "./jubilee-pigment-picker": "./controls/jubilee-pigment-picker.js",
     "./jubilee-lock-visibility": "./controls/jubilee-lock-visibility.js",
-    "./jubilee-trolley-order": "./controls/jubilee-trolley-order.js"
+    "./jubilee-trolley-order": "./controls/jubilee-trolley-order.js",
+    "./jubilee-calendar-flip": "./controls/jubilee-calendar-flip.js",
+    "./jubilee-label-dispenser": "./controls/jubilee-label-dispenser.js",
+    "./jubilee-binocular-compare": "./controls/jubilee-binocular-compare.js"
   },
   "files": [
     "controls",
