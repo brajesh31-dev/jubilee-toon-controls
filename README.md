@@ -1,7 +1,7 @@
 # Jubilee Toon Controls
 An original cast of illustrated, living controls: real native input state, elastic hand-inked animation, self-contained images and zero runtime dependencies.
 
-**Target:** 45 independent controls. Source implements 39; browser and release status verified separately.
+**Target:** 45 independent controls. Source implements 42; browser and release status verified separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/jubilee-toon-controls/)
 - [Installation](docs/INSTALL.md)
@@ -52,6 +52,9 @@ An original cast of illustrated, living controls: real native input state, elast
 | Card Sort | `@brajesh31-dev/jubilee-card-sort` |
 | Thermometer Convert | `@brajesh31-dev/jubilee-thermometer-convert` |
 | Capsule Export | `@brajesh31-dev/jubilee-capsule-export` |
+| Engine Retry | `@brajesh31-dev/jubilee-engine-retry` |
+| Ruler Split | `@brajesh31-dev/jubilee-ruler-split` |
+| Dayclock Schedule | `@brajesh31-dev/jubilee-dayclock-schedule` |
 
 ## Build and verification
 
