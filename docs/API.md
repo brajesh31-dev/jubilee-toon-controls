@@ -23,3 +23,7 @@ All elements are standalone form-associated custom elements exposing actual valu
 - `jubilee-carbon-copy`: text setter, copy promise, value {text,copied}.
 - `jubilee-file-accordion`: value is selected label or null.
 - `jubilee-tape-band`: value {low,high}; 0–100 noncrossing.
+
+- `jubilee-pigment-picker`: value returns exact hexadecimal color.
+- `jubilee-lock-visibility`: value is visibility boolean; password getter returns input only to explicit caller.
+- `jubilee-trolley-order`: value ordered list; selected item remains identified after reorder.
