@@ -9,3 +9,12 @@ A real lantern thumb slides across the rail with continuous sampled position and
 
 ## Air-Pump Range
 The glove and piston move together with actual range state in both directions; while moving, a separate puffing body replaces the resting one. Native range remains keyboard and touch usable.
+
+## Stamp Check
+Character compresses and leans into the actual check pad while independent glove sweeps; reverse wipes real check.
+
+## Ticket Radio
+Awake ticket rises and settles with distinct illustrated pose; other characters nod down; native radio is the actual selection.
+
+## Pencil Field
+Measured caret position follows native selection including Home/End and scrolling; character reacts only to genuine input.
