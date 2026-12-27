@@ -15,7 +15,10 @@
     "./jubilee-pump-range": "./controls/jubilee-pump-range.js",
     "./jubilee-stamp-check": "./controls/jubilee-stamp-check.js",
     "./jubilee-ticket-radio": "./controls/jubilee-ticket-radio.js",
-    "./jubilee-pencil-field": "./controls/jubilee-pencil-field.js"
+    "./jubilee-pencil-field": "./controls/jubilee-pencil-field.js",
+    "./jubilee-page-tabs": "./controls/jubilee-page-tabs.js",
+    "./jubilee-bellows-progress": "./controls/jubilee-bellows-progress.js",
+    "./jubilee-rosette-rating": "./controls/jubilee-rosette-rating.js"
   },
   "files": [
     "controls",
