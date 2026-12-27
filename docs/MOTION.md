@@ -99,3 +99,12 @@ Independent needle rotates according to actual elapsed milliseconds and actor re
 
 ## Booth Review
 Shutter opens with explicit review; ticket moves into view on confirmation, cancellation/undo retracts state; edits invalidate review.
+
+## Reel History
+Independent reel rotates forwards on commit and redo, reverses on undo, with signed body recoil.
+
+## Curtain Dialog
+Curtains open on modal state, close after confirmation or cancellation; opener focus restored; no fake dialog.
+
+## Telescope Zoom
+The telescope extends while zoomed and retracts on reset; actual image scale interpolates in either direction.
