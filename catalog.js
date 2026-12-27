@@ -364,5 +364,39 @@ export const ITEMS=[
       "booth-active.webp"
     ],
     "tag": "jubilee-booth-review"
+  },
+  {
+    "slug": "jubilee-reel-history",
+    "title": "Reel History",
+    "category": "Actions",
+    "description": "An illustrated film reel rotates with actual committed label edits, undo, redo and branch invalidation.",
+    "art": [
+      "reel-rest.webp",
+      "reel-active.webp"
+    ],
+    "tag": "jubilee-reel-history"
+  },
+  {
+    "slug": "jubilee-curtain-dialog",
+    "title": "Curtain Dialog",
+    "category": "Actions",
+    "description": "An ornate theater curtain opens an actual native modal, then commits a local scene only on Apply.",
+    "art": [
+      "curtain-rest.webp",
+      "curtain-active.webp"
+    ],
+    "tag": "jubilee-curtain-dialog"
+  },
+  {
+    "slug": "jubilee-telescope-zoom",
+    "title": "Telescope Zoom",
+    "category": "Selection",
+    "description": "An extending brass telescope controls real 100\u2013300% crop scaling of an original observatory illustration.",
+    "art": [
+      "telescope-rest.webp",
+      "telescope-active.webp",
+      "telescope-view.webp"
+    ],
+    "tag": "jubilee-telescope-zoom"
   }
 ];
