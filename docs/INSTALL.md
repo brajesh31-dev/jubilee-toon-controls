@@ -18,4 +18,7 @@ Download individual standalone JS source from each full demo. Import it with a m
 | Magnifier Search | `npm i @brajesh31-dev/jubilee-magnifier-search` |
 | Suitcase Intake | `npm i @brajesh31-dev/jubilee-suitcase-intake` |
 | Alarm Countdown | `npm i @brajesh31-dev/jubilee-alarm-countdown` |
+| Carbon Copy | `npm i @brajesh31-dev/jubilee-carbon-copy` |
+| File Accordion | `npm i @brajesh31-dev/jubilee-file-accordion` |
+| Tape Band | `npm i @brajesh31-dev/jubilee-tape-band` |
 | Full kit | `npm i @brajesh31-dev/jubilee-toon-controls` |
