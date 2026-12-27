@@ -99,5 +99,38 @@ export const ITEMS=[
       "rosette-awake.webp"
     ],
     "tag": "jubilee-rosette-rating"
+  },
+  {
+    "slug": "jubilee-envelope-notice",
+    "title": "Envelope Notice",
+    "category": "Messages",
+    "description": "A living original envelope reveals a real caller-supplied local message. Dismiss and restore.",
+    "art": [
+      "envelope-rest.webp",
+      "envelope-open.webp"
+    ],
+    "tag": "jubilee-envelope-notice"
+  },
+  {
+    "slug": "jubilee-kite-help",
+    "title": "Kite Help",
+    "category": "Messages",
+    "description": "A sleepy original kite becomes animated when real help opens on hover, focus or tap. Escape closes.",
+    "art": [
+      "kite-rest.webp",
+      "kite-awake.webp"
+    ],
+    "tag": "jubilee-kite-help"
+  },
+  {
+    "slug": "jubilee-tally-stepper",
+    "title": "Tally Stepper",
+    "category": "Fields",
+    "description": "A hand tally counter character shows the actual bounded 0\u201399 number, with reversible native actions.",
+    "art": [
+      "counter-rest.webp",
+      "counter-awake.webp"
+    ],
+    "tag": "jubilee-tally-stepper"
   }
 ];
