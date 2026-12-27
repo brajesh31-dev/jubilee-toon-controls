@@ -54,3 +54,12 @@ An accordion box expands with the opened disclosure, folds when closed; exclusiv
 
 ## Tape Band
 Tape and marked span follow real endpoints with reversible continuous transitions; character reacts to input and returns to rest.
+
+## Pigment Picker
+Palette leans with a pigment impression, independent swatch expands, reversible selection through real radios.
+
+## Lock Visibility
+Shackle opens as input type switches, reversible squash and tilt; no password stored or logged; form contains only visibility state.
+
+## Trolley Order
+Actual queue positions move the trolley in both directions on the rail, velocity anticipation and settle; boundary buttons disabled.
