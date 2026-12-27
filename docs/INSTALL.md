@@ -9,4 +9,7 @@ Download individual standalone JS source from each full demo. Import it with a m
 | Stamp Check | `npm i @brajesh31-dev/jubilee-stamp-check` |
 | Ticket Radio | `npm i @brajesh31-dev/jubilee-ticket-radio` |
 | Pencil Field | `npm i @brajesh31-dev/jubilee-pencil-field` |
+| Page Tabs | `npm i @brajesh31-dev/jubilee-page-tabs` |
+| Bellows Progress | `npm i @brajesh31-dev/jubilee-bellows-progress` |
+| Rosette Rating | `npm i @brajesh31-dev/jubilee-rosette-rating` |
 | Full kit | `npm i @brajesh31-dev/jubilee-toon-controls` |
