@@ -90,3 +90,12 @@ Cover opens and ribbon unfurls only when marked; clears retract the ribbon; actu
 
 ## Sift Filter
 Colander shakes with each real change; matching record labels fall into the list with staggered motion; reset restores all.
+
+## Signal Priority
+Actual luminous lens changes in place and the signal responds with directional body tilt; native keyboard radio behavior.
+
+## Pocket Stopwatch
+Independent needle rotates according to actual elapsed milliseconds and actor reacts to start/pause; reset returns needle exactly.
+
+## Booth Review
+Shutter opens with explicit review; ticket moves into view on confirmation, cancellation/undo retracts state; edits invalidate review.
