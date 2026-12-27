@@ -48,7 +48,10 @@
     "./jubilee-telescope-zoom": "./controls/jubilee-telescope-zoom.js",
     "./jubilee-card-sort": "./controls/jubilee-card-sort.js",
     "./jubilee-thermometer-convert": "./controls/jubilee-thermometer-convert.js",
-    "./jubilee-capsule-export": "./controls/jubilee-capsule-export.js"
+    "./jubilee-capsule-export": "./controls/jubilee-capsule-export.js",
+    "./jubilee-engine-retry": "./controls/jubilee-engine-retry.js",
+    "./jubilee-ruler-split": "./controls/jubilee-ruler-split.js",
+    "./jubilee-dayclock-schedule": "./controls/jubilee-dayclock-schedule.js"
   },
   "files": [
     "controls",
