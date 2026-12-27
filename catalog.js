@@ -32,5 +32,38 @@ export const ITEMS=[
       "pump-puff.webp"
     ],
     "tag": "jubilee-pump-range"
+  },
+  {
+    "slug": "jubilee-stamp-check",
+    "title": "Stamp Check",
+    "category": "Selection",
+    "description": "Original stamp prop contacts its own pad to mark a real native checkbox, wipes away on reverse.",
+    "art": [
+      "stamp-rest.webp",
+      "stamp-press.webp"
+    ],
+    "tag": "jubilee-stamp-check"
+  },
+  {
+    "slug": "jubilee-ticket-radio",
+    "title": "Ticket Radio",
+    "category": "Selection",
+    "description": "Three scalloped original ticket characters: the actual selected ticket wakes and kicks, the previous one sleeps.",
+    "art": [
+      "ticket-rest.webp",
+      "ticket-awake.webp"
+    ],
+    "tag": "jubilee-ticket-radio"
+  },
+  {
+    "slug": "jubilee-pencil-field",
+    "title": "Pencil Field",
+    "category": "Fields",
+    "description": "A distinct wooden pencil character follows the real caret, hops on typing and tracks native edits.",
+    "art": [
+      "pencil-rest.webp",
+      "pencil-write.webp"
+    ],
+    "tag": "jubilee-pencil-field"
   }
 ];
