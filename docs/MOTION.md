@@ -108,3 +108,12 @@ Curtains open on modal state, close after confirmation or cancellation; opener f
 
 ## Telescope Zoom
 The telescope extends while zoomed and retracts on reset; actual image scale interpolates in either direction.
+
+## Card Sort
+Actual DOM cards travel to sorted positions with FLIP transforms, reversing direction on reverse sort.
+
+## Thermometer Convert
+Mercury height interpolates with canonical temperature changes only; unit conversion preserves liquid position.
+
+## Capsule Export
+Capsule opens and ejects an independently moving message on actual browser download request; never claims saved status.
