@@ -18,7 +18,10 @@
     "./jubilee-pencil-field": "./controls/jubilee-pencil-field.js",
     "./jubilee-page-tabs": "./controls/jubilee-page-tabs.js",
     "./jubilee-bellows-progress": "./controls/jubilee-bellows-progress.js",
-    "./jubilee-rosette-rating": "./controls/jubilee-rosette-rating.js"
+    "./jubilee-rosette-rating": "./controls/jubilee-rosette-rating.js",
+    "./jubilee-envelope-notice": "./controls/jubilee-envelope-notice.js",
+    "./jubilee-kite-help": "./controls/jubilee-kite-help.js",
+    "./jubilee-tally-stepper": "./controls/jubilee-tally-stepper.js"
   },
   "files": [
     "controls",
