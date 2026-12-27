@@ -27,3 +27,12 @@ Actual fill follows supplied value, straining face changes only during incomplet
 
 ## Rosette Rating
 Distinct illustrated awake/sleeping medallions rebound in actual changed order with reverse sequence and real form value.
+
+## Envelope Notice
+The original envelope opens and a separate literal message letter springs out, dismissal closes and undo restores actual message.
+
+## Kite Help
+The original kite moves and reveals its actual hint bubble; real native focus/tap/Escape state, reduced motion immediate.
+
+## Tally Stepper
+The actual digit rolls in the direction of the step while the character reacts and settles.
