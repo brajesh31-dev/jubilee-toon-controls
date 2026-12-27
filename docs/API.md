@@ -27,3 +27,7 @@ All elements are standalone form-associated custom elements exposing actual valu
 - `jubilee-pigment-picker`: value returns exact hexadecimal color.
 - `jubilee-lock-visibility`: value is visibility boolean; password getter returns input only to explicit caller.
 - `jubilee-trolley-order`: value ordered list; selected item remains identified after reorder.
+
+- `jubilee-calendar-flip`: ISO date setter and getter; bounds 2026–2028.
+- `jubilee-label-dispenser`: value array of up to five unique nonempty labels.
+- `jubilee-binocular-compare`: value integer 0–100; exact layer clipping percentage.
