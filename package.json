@@ -33,7 +33,10 @@
     "./jubilee-trolley-order": "./controls/jubilee-trolley-order.js",
     "./jubilee-calendar-flip": "./controls/jubilee-calendar-flip.js",
     "./jubilee-label-dispenser": "./controls/jubilee-label-dispenser.js",
-    "./jubilee-binocular-compare": "./controls/jubilee-binocular-compare.js"
+    "./jubilee-binocular-compare": "./controls/jubilee-binocular-compare.js",
+    "./jubilee-horn-volume": "./controls/jubilee-horn-volume.js",
+    "./jubilee-typewriter-note": "./controls/jubilee-typewriter-note.js",
+    "./jubilee-balance-allocation": "./controls/jubilee-balance-allocation.js"
   },
   "files": [
     "controls",
