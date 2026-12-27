@@ -42,7 +42,10 @@
     "./jubilee-sift-filter": "./controls/jubilee-sift-filter.js",
     "./jubilee-signal-priority": "./controls/jubilee-signal-priority.js",
     "./jubilee-pocket-stopwatch": "./controls/jubilee-pocket-stopwatch.js",
-    "./jubilee-booth-review": "./controls/jubilee-booth-review.js"
+    "./jubilee-booth-review": "./controls/jubilee-booth-review.js",
+    "./jubilee-reel-history": "./controls/jubilee-reel-history.js",
+    "./jubilee-curtain-dialog": "./controls/jubilee-curtain-dialog.js",
+    "./jubilee-telescope-zoom": "./controls/jubilee-telescope-zoom.js"
   },
   "files": [
     "controls",
