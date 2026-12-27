@@ -431,5 +431,38 @@ export const ITEMS=[
       "capsule-active.webp"
     ],
     "tag": "jubilee-capsule-export"
+  },
+  {
+    "slug": "jubilee-engine-retry",
+    "title": "Engine Retry",
+    "category": "Actions",
+    "description": "Original hand-cranked engine indicates an actual asynchronous task, explicit demo failure, retry and cancellation without network.",
+    "art": [
+      "engine-rest.webp",
+      "engine-active.webp"
+    ],
+    "tag": "jubilee-engine-retry"
+  },
+  {
+    "slug": "jubilee-ruler-split",
+    "title": "Ruler Split",
+    "category": "Selection",
+    "description": "A folding ruler controls actual responsive pane proportions with pointer and keyboard divider and native slider.",
+    "art": [
+      "ruler-rest.webp",
+      "ruler-active.webp"
+    ],
+    "tag": "jubilee-ruler-split"
+  },
+  {
+    "slug": "jubilee-dayclock-schedule",
+    "title": "Dayclock Schedule",
+    "category": "Fields",
+    "description": "A moon-and-sun clock depicts a real 24-hour interval with overnight and zero-duration handling.",
+    "art": [
+      "dayclock-rest.webp",
+      "dayclock-active.webp"
+    ],
+    "tag": "jubilee-dayclock-schedule"
   }
 ];
