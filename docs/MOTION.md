@@ -117,3 +117,12 @@ Mercury height interpolates with canonical temperature changes only; unit conver
 
 ## Capsule Export
 Capsule opens and ejects an independently moving message on actual browser download request; never claims saved status.
+
+## Engine Retry
+Independent flywheel rotates only while actual task pending; cancellation stops it; task result drives state, not fake progress.
+
+## Ruler Split
+Actual divider tracks the pointer, left/right widths change instantly and reversibly; ruler unfolds at wider split.
+
+## Dayclock Schedule
+Independent dial arc matches exact interval and needle moves to actual end time; actor changes for overnight.
