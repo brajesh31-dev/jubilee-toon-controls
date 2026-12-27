@@ -45,3 +45,12 @@ Original suitcase opens only with accepted files, rebounds on actual add/remove,
 
 ## Alarm Countdown
 Clock expression changes on real running/completion, numeric dial reports exact remaining time, completion shakes only after actual time elapses.
+
+## Carbon Copy
+Compression, opening rebound and paper ejection follow actual clipboard success; edits retract the paper, denied access selects text for manual copy.
+
+## File Accordion
+An accordion box expands with the opened disclosure, folds when closed; exclusive animated panel, keyboard-native buttons.
+
+## Tape Band
+Tape and marked span follow real endpoints with reversible continuous transitions; character reacts to input and returns to rest.
