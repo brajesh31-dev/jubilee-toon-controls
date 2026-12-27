@@ -331,5 +331,38 @@ export const ITEMS=[
       "colander-active.webp"
     ],
     "tag": "jubilee-sift-filter"
+  },
+  {
+    "slug": "jubilee-signal-priority",
+    "title": "Signal Priority",
+    "category": "Selection",
+    "description": "Three actual native radio lenses light the original painted traffic signal according to the chosen priority.",
+    "art": [
+      "signal-rest.webp",
+      "signal-active.webp"
+    ],
+    "tag": "jubilee-signal-priority"
+  },
+  {
+    "slug": "jubilee-pocket-stopwatch",
+    "title": "Pocket Stopwatch",
+    "category": "Progress",
+    "description": "An original brass stopwatch tracks real elapsed monotonic time and up to five timestamped laps.",
+    "art": [
+      "pocketwatch-rest.webp",
+      "pocketwatch-active.webp"
+    ],
+    "tag": "jubilee-pocket-stopwatch"
+  },
+  {
+    "slug": "jubilee-booth-review",
+    "title": "Booth Review",
+    "category": "Actions",
+    "description": "A painted ticket booth permits real local screening and count review, explicit confirmation, cancellation and undo; no purchase.",
+    "art": [
+      "booth-rest.webp",
+      "booth-active.webp"
+    ],
+    "tag": "jubilee-booth-review"
   }
 ];
