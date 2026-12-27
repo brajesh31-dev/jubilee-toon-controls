@@ -132,5 +132,38 @@ export const ITEMS=[
       "counter-awake.webp"
     ],
     "tag": "jubilee-tally-stepper"
+  },
+  {
+    "slug": "jubilee-magnifier-search",
+    "title": "Magnifier Search",
+    "category": "Fields",
+    "description": "An original magnifying-glass character wakes to locate real matching local records, then select a match.",
+    "art": [
+      "magnifier-rest.webp",
+      "magnifier-awake.webp"
+    ],
+    "tag": "jubilee-magnifier-search"
+  },
+  {
+    "slug": "jubilee-suitcase-intake",
+    "title": "Suitcase Intake",
+    "category": "Actions",
+    "description": "Collect real local file metadata by native file choice or drop, bounded to three small files and removable.",
+    "art": [
+      "case-rest.webp",
+      "case-open.webp"
+    ],
+    "tag": "jubilee-suitcase-intake"
+  },
+  {
+    "slug": "jubilee-alarm-countdown",
+    "title": "Alarm Countdown",
+    "category": "Progress",
+    "description": "Actual monotonic 1\u201360 second countdown, pause/resume and reset, no autoplay music or fake progress.",
+    "art": [
+      "clock-rest.webp",
+      "clock-awake.webp"
+    ],
+    "tag": "jubilee-alarm-countdown"
   }
 ];
