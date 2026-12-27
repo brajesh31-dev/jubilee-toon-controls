@@ -35,3 +35,7 @@ All elements are standalone form-associated custom elements exposing actual valu
 - `jubilee-horn-volume`: value {level,muted,effective}; no autoplay.
 - `jubilee-typewriter-note`: value string, maximum 160, no storage or network.
 - `jubilee-balance-allocation`: value {left,right}, sum exactly 12.
+
+- `jubilee-skate-position`: value {x,y}, integers 0–100; pointer cancellation restores both.
+- `jubilee-storybook-mark`: value {page,saved}; integer 1–300, no persistent storage.
+- `jubilee-sift-filter`: value selected category array; matches ordered list; empty shows all.
