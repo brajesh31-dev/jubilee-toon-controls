@@ -27,7 +27,10 @@
     "./jubilee-alarm-countdown": "./controls/jubilee-alarm-countdown.js",
     "./jubilee-carbon-copy": "./controls/jubilee-carbon-copy.js",
     "./jubilee-file-accordion": "./controls/jubilee-file-accordion.js",
-    "./jubilee-tape-band": "./controls/jubilee-tape-band.js"
+    "./jubilee-tape-band": "./controls/jubilee-tape-band.js",
+    "./jubilee-pigment-picker": "./controls/jubilee-pigment-picker.js",
+    "./jubilee-lock-visibility": "./controls/jubilee-lock-visibility.js",
+    "./jubilee-trolley-order": "./controls/jubilee-trolley-order.js"
   },
   "files": [
     "controls",
