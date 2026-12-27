@@ -1,7 +1,7 @@
 # Jubilee Toon Controls
 An original cast of illustrated, living controls: real native input state, elastic hand-inked animation, self-contained images and zero runtime dependencies.
 
-**Target:** 45 independent controls. Source implements 42; browser and release status verified separately.
+**Target:** 45 independent controls. Source implements 45; browser and release status verified separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/jubilee-toon-controls/)
 - [Installation](docs/INSTALL.md)
@@ -55,6 +55,9 @@ An original cast of illustrated, living controls: real native input state, elast
 | Engine Retry | `@brajesh31-dev/jubilee-engine-retry` |
 | Ruler Split | `@brajesh31-dev/jubilee-ruler-split` |
 | Dayclock Schedule | `@brajesh31-dev/jubilee-dayclock-schedule` |
+| Toolchest Check | `@brajesh31-dev/jubilee-toolchest-check` |
+| Telegraph Shortcut | `@brajesh31-dev/jubilee-telegraph-shortcut` |
+| Clapper Slate | `@brajesh31-dev/jubilee-clapper-slate` |
 
 ## Build and verification
 
