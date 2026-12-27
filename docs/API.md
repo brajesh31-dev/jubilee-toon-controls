@@ -51,3 +51,7 @@ All elements are standalone form-associated custom elements exposing actual valu
 - `jubilee-card-sort`: value {key,ascending,records}; stable equal-key order.
 - `jubilee-thermometer-convert`: value {celsius,fahrenheit,unit}; -40–100°C.
 - `jubilee-capsule-export`: data setter; download() requests download; value metadata or null.
+
+- `jubilee-engine-retry`: task callback accepts AbortSignal; value {state,attempt}.
+- `jubilee-ruler-split`: value split integer 20–80; cancel restores drag starting point.
+- `jubilee-dayclock-schedule`: value {start,end,duration,overnight}, duration in minutes.
