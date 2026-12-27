@@ -24,4 +24,7 @@ Download individual standalone JS source from each full demo. Import it with a m
 | Pigment Picker | `npm i @brajesh31-dev/jubilee-pigment-picker` |
 | Lock Visibility | `npm i @brajesh31-dev/jubilee-lock-visibility` |
 | Trolley Order | `npm i @brajesh31-dev/jubilee-trolley-order` |
+| Calendar Flip | `npm i @brajesh31-dev/jubilee-calendar-flip` |
+| Label Dispenser | `npm i @brajesh31-dev/jubilee-label-dispenser` |
+| Binocular Compare | `npm i @brajesh31-dev/jubilee-binocular-compare` |
 | Full kit | `npm i @brajesh31-dev/jubilee-toon-controls` |
