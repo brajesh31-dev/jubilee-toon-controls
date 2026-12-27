@@ -33,4 +33,7 @@ Download individual standalone JS source from each full demo. Import it with a m
 | Skate Position | `npm i @brajesh31-dev/jubilee-skate-position` |
 | Storybook Mark | `npm i @brajesh31-dev/jubilee-storybook-mark` |
 | Sift Filter | `npm i @brajesh31-dev/jubilee-sift-filter` |
+| Signal Priority | `npm i @brajesh31-dev/jubilee-signal-priority` |
+| Pocket Stopwatch | `npm i @brajesh31-dev/jubilee-pocket-stopwatch` |
+| Booth Review | `npm i @brajesh31-dev/jubilee-booth-review` |
 | Full kit | `npm i @brajesh31-dev/jubilee-toon-controls` |
