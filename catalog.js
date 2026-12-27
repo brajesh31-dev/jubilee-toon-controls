@@ -265,5 +265,38 @@ export const ITEMS=[
       "binocular-scene.webp"
     ],
     "tag": "jubilee-binocular-compare"
+  },
+  {
+    "slug": "jubilee-horn-volume",
+    "title": "Horn Volume",
+    "category": "Selection",
+    "description": "A brass horn controls true volume and mute restoration, with an explicit short nonmusical noise sample.",
+    "art": [
+      "gramophone-rest.webp",
+      "gramophone-active.webp"
+    ],
+    "tag": "jubilee-horn-volume"
+  },
+  {
+    "slug": "jubilee-typewriter-note",
+    "title": "Typewriter Note",
+    "category": "Fields",
+    "description": "A painted manual typewriter follows an actual multiline local note, with paper carriage following the caret.",
+    "art": [
+      "typewriter-rest.webp",
+      "typewriter-active.webp"
+    ],
+    "tag": "jubilee-typewriter-note"
+  },
+  {
+    "slug": "jubilee-balance-allocation",
+    "title": "Balance Allocation",
+    "category": "Selection",
+    "description": "A balance scale shifts 12 conserved tokens between independently suspended pans.",
+    "art": [
+      "balance-rest.webp",
+      "balance-active.webp"
+    ],
+    "tag": "jubilee-balance-allocation"
   }
 ];
