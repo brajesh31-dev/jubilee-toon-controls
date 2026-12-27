@@ -12,4 +12,7 @@ Download individual standalone JS source from each full demo. Import it with a m
 | Page Tabs | `npm i @brajesh31-dev/jubilee-page-tabs` |
 | Bellows Progress | `npm i @brajesh31-dev/jubilee-bellows-progress` |
 | Rosette Rating | `npm i @brajesh31-dev/jubilee-rosette-rating` |
+| Envelope Notice | `npm i @brajesh31-dev/jubilee-envelope-notice` |
+| Kite Help | `npm i @brajesh31-dev/jubilee-kite-help` |
+| Tally Stepper | `npm i @brajesh31-dev/jubilee-tally-stepper` |
 | Full kit | `npm i @brajesh31-dev/jubilee-toon-controls` |
