@@ -39,4 +39,7 @@ Download individual standalone JS source from each full demo. Import it with a m
 | Reel History | `npm i @brajesh31-dev/jubilee-reel-history` |
 | Curtain Dialog | `npm i @brajesh31-dev/jubilee-curtain-dialog` |
 | Telescope Zoom | `npm i @brajesh31-dev/jubilee-telescope-zoom` |
+| Card Sort | `npm i @brajesh31-dev/jubilee-card-sort` |
+| Thermometer Convert | `npm i @brajesh31-dev/jubilee-thermometer-convert` |
+| Capsule Export | `npm i @brajesh31-dev/jubilee-capsule-export` |
 | Full kit | `npm i @brajesh31-dev/jubilee-toon-controls` |
