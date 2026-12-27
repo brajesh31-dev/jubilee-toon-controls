@@ -30,4 +30,7 @@ Download individual standalone JS source from each full demo. Import it with a m
 | Horn Volume | `npm i @brajesh31-dev/jubilee-horn-volume` |
 | Typewriter Note | `npm i @brajesh31-dev/jubilee-typewriter-note` |
 | Balance Allocation | `npm i @brajesh31-dev/jubilee-balance-allocation` |
+| Skate Position | `npm i @brajesh31-dev/jubilee-skate-position` |
+| Storybook Mark | `npm i @brajesh31-dev/jubilee-storybook-mark` |
+| Sift Filter | `npm i @brajesh31-dev/jubilee-sift-filter` |
 | Full kit | `npm i @brajesh31-dev/jubilee-toon-controls` |
