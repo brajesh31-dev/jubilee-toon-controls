@@ -1,7 +1,7 @@
 # Jubilee Toon Controls
 An original cast of illustrated, living controls: real native input state, elastic hand-inked animation, self-contained images and zero runtime dependencies.
 
-**Target:** 45 independent controls. Source implements 18; browser and release status verified separately.
+**Target:** 45 independent controls. Source implements 21; browser and release status verified separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/jubilee-toon-controls/)
 - [Installation](docs/INSTALL.md)
@@ -31,6 +31,9 @@ An original cast of illustrated, living controls: real native input state, elast
 | Carbon Copy | `@brajesh31-dev/jubilee-carbon-copy` |
 | File Accordion | `@brajesh31-dev/jubilee-file-accordion` |
 | Tape Band | `@brajesh31-dev/jubilee-tape-band` |
+| Pigment Picker | `@brajesh31-dev/jubilee-pigment-picker` |
+| Lock Visibility | `@brajesh31-dev/jubilee-lock-visibility` |
+| Trolley Order | `@brajesh31-dev/jubilee-trolley-order` |
 
 ## Build and verification
 
