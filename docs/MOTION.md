@@ -81,3 +81,12 @@ The paper moves according to actual caret column and row while the painted machi
 
 ## Balance Allocation
 Real weight distribution rotates the beam and oppositely moves each pan with damped settle, explicit reversible transfer.
+
+## Skate Position
+The skate rolls to the actual bounded pointer location in both directions, interruption and cancellation supported, keyboard arrows move five units.
+
+## Storybook Mark
+Cover opens and ribbon unfurls only when marked; clears retract the ribbon; actual resume restores saved page.
+
+## Sift Filter
+Colander shakes with each real change; matching record labels fall into the list with staggered motion; reset restores all.
