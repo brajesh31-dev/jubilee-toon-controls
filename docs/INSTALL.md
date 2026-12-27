@@ -21,4 +21,7 @@ Download individual standalone JS source from each full demo. Import it with a m
 | Carbon Copy | `npm i @brajesh31-dev/jubilee-carbon-copy` |
 | File Accordion | `npm i @brajesh31-dev/jubilee-file-accordion` |
 | Tape Band | `npm i @brajesh31-dev/jubilee-tape-band` |
+| Pigment Picker | `npm i @brajesh31-dev/jubilee-pigment-picker` |
+| Lock Visibility | `npm i @brajesh31-dev/jubilee-lock-visibility` |
+| Trolley Order | `npm i @brajesh31-dev/jubilee-trolley-order` |
 | Full kit | `npm i @brajesh31-dev/jubilee-toon-controls` |
