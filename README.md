@@ -1,7 +1,7 @@
 # Jubilee Toon Controls
 An original cast of illustrated, living controls: real native input state, elastic hand-inked animation, self-contained images and zero runtime dependencies.
 
-**Target:** 45 independent controls. Source implements 33; browser and release status verified separately.
+**Target:** 45 independent controls. Source implements 36; browser and release status verified separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/jubilee-toon-controls/)
 - [Installation](docs/INSTALL.md)
@@ -46,6 +46,9 @@ An original cast of illustrated, living controls: real native input state, elast
 | Signal Priority | `@brajesh31-dev/jubilee-signal-priority` |
 | Pocket Stopwatch | `@brajesh31-dev/jubilee-pocket-stopwatch` |
 | Booth Review | `@brajesh31-dev/jubilee-booth-review` |
+| Reel History | `@brajesh31-dev/jubilee-reel-history` |
+| Curtain Dialog | `@brajesh31-dev/jubilee-curtain-dialog` |
+| Telescope Zoom | `@brajesh31-dev/jubilee-telescope-zoom` |
 
 ## Build and verification
 
