@@ -11,3 +11,7 @@ All elements are standalone form-associated custom elements exposing actual valu
 - `jubilee-page-tabs`: Scene, Color, Timing native tab selection plus keyboard navigation.
 - `jubilee-bellows-progress`: value setter/getter bounded integer 0–100, native progress.
 - `jubilee-rosette-rating`: native rating 0–5, clear.
+
+- `jubilee-envelope-notice`: message setter; shown message value or null.
+- `jubilee-kite-help`: hint setter and open boolean.
+- `jubilee-tally-stepper`: bounded integer value setter/getter.
