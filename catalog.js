@@ -165,5 +165,38 @@ export const ITEMS=[
       "clock-awake.webp"
     ],
     "tag": "jubilee-alarm-countdown"
+  },
+  {
+    "slug": "jubilee-carbon-copy",
+    "title": "Carbon Copy",
+    "category": "Actions",
+    "description": "A painted carbon-paper press opens and ejects a copy only after successful real clipboard writes.",
+    "art": [
+      "press-rest.webp",
+      "press-active.webp"
+    ],
+    "tag": "jubilee-carbon-copy"
+  },
+  {
+    "slug": "jubilee-file-accordion",
+    "title": "File Accordion",
+    "category": "Navigation",
+    "description": "A canvas concertina file box unfolds on exclusive, repeatable accessible disclosure.",
+    "art": [
+      "accordion-rest.webp",
+      "accordion-active.webp"
+    ],
+    "tag": "jubilee-file-accordion"
+  },
+  {
+    "slug": "jubilee-tape-band",
+    "title": "Tape Band",
+    "category": "Selection",
+    "description": "Two bounded numeric endpoints move the actual length and selected span on a measuring tape character.",
+    "art": [
+      "tape-rest.webp",
+      "tape-active.webp"
+    ],
+    "tag": "jubilee-tape-band"
   }
 ];
