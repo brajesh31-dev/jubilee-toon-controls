@@ -15,3 +15,7 @@ All elements are standalone form-associated custom elements exposing actual valu
 - `jubilee-envelope-notice`: message setter; shown message value or null.
 - `jubilee-kite-help`: hint setter and open boolean.
 - `jubilee-tally-stepper`: bounded integer value setter/getter.
+
+- `jubilee-magnifier-search`: query,selected; matches array.
+- `jubilee-suitcase-intake`: selected file metadata array; no upload.
+- `jubilee-alarm-countdown`: duration,remaining milliseconds,running.
